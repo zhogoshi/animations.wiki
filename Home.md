@@ -15,24 +15,6 @@ It supports various easing functions, keyframe animations, and customizable exec
 - Bezier curve-based easing functions
 - Thread-safe execution
 
-## Contents 📚
-
-1. Animations
-   - [Creating Animations](#creating-animations)
-   - [Executing Animations](#executing-animations)
-   - [Configuring Animations](#configuring-animations)
-
-2. Executors
-   - [Creating Executors](#creating-executors)
-   - [Predefined Executors](#predefined-executors)
-   - [Configuring Executors](#configuring-executors)
-
-3. Easings
-   - [Description](#easing-description)
-   - [Creating Easings](#creating-easings)
-   - [Beziers](#beziers)
-   - [KeyFrames](#keyframes)
-
 ## Animations 🎬
 
 ### Creating Animations
