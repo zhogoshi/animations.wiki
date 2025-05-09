@@ -147,11 +147,11 @@ AnimationExecutor executor = new SimpleAnimationExecutor() {
 
 // Or using builder pattern
 AnimationExecutor customExecutor = new SimpleAnimationExecutor()
-    .setFps(60.0)
-    .setParallel(true)
-    .setOnStart(() -> System.out.println("Animation started"))
-    .setOnUpdate((animations, deltaTime) -> System.out.println("Updating animations"))
-    .setOnStop(() -> System.out.println("Animation stopped"));
+    .fps(60.0)
+    .parallelProcessing(true)
+    .onStart(() -> System.out.println("Animation started"))
+    .onUpdate((animations, deltaTime) -> System.out.println("Updating animations"))
+    .onStop(() -> System.out.println("Animation stopped"));
 ```
 
 ### Predefined Executors
@@ -177,8 +177,8 @@ val executor = executor {
 #### Java
 ```java
 AnimationExecutor executor = new SimpleAnimationExecutor()
-    .setFps(120.0)
-    .setParallel(true);
+    .fps(120.0)
+    .parallelProcessing(true);
 ```
 
 ## Easings 📈
@@ -228,41 +228,6 @@ Easing customEasing = value -> {
         return (Math.pow(2.0 * value - 2.0, 2.0) * ((c2 + 1.0) * (value * 2.0 - 2.0) + c2) + 2.0) / 2.0;
     }
 };
-```
-
-#### KeyFrame-based Easings
-
-##### Kotlin DSL
-```kotlin
-val keyframeEasing = keyFramedEasing {
-    keyframe(0.0, 0.0)
-    keyframe(0.5, 0.8, Easings.CUBIC_OUT)
-    keyframe(1.0, 1.0)
-}
-```
-
-##### Java
-```java
-List<KeyFrame> keyframes = Arrays.asList(
-    new KeyFrame(0.0, 0.0),
-    new KeyFrame(0.5, 0.8, Easings.CUBIC_OUT),
-    new KeyFrame(1.0, 1.0)
-);
-Easing keyframeEasing = new KeyFramesEasing(keyframes);
-```
-
-#### Bezier-based Easings
-
-##### Kotlin DSL
-```kotlin
-// Example of BACK_BOTH bezier easing
-val bezierEasing = CubicBezier(0.68, -0.6, 0.32, 1.6)
-```
-
-##### Java
-```java
-// Example of BACK_BOTH bezier easing
-Easing bezierEasing = new CubicBezier(0.68, -0.6, 0.32, 1.6);
 ```
 
 ### Predefined Easings
