@@ -1,6 +1,6 @@
 ### [Project](https://github.com/zhogoshi/animations/)
-### [Wiki](https://github.com/zhogoshi/animations/wiki/Wiki)
-### [Home](https://github.com/zhogoshi/animations/wiki/Wiki#home)
+### [Wiki](https://github.com/zhogoshi/animations/wiki)
+### [Home](https://github.com/zhogoshi/animations/wiki#home)
 * [Features](https://github.com/zhogoshi/animations/wiki/Wiki#features)
 ### [Animations](https://github.com/zhogoshi/animations/wiki#animations)
 * [Creating Animations](https://github.com/zhogoshi/animations/wiki#creating-animations)
