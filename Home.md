@@ -6,14 +6,13 @@ Welcome to the Animations Library documentation!\
 This library provides a powerful and flexible way to create smooth animations in Java and Kotlin applications.\
 It supports various easing functions, keyframe animations, and customizable executors.
 
-### Features ✨
-- Smooth animations with configurable easing functions
-- Support for keyframe-based animations
-- Customizable animation executors
-- Kotlin DSL support
-- Java-friendly API
-- Bezier curve-based easing functions
-- Thread-safe execution
+### Features
+
+- 🎨 **Customizable Easing**: Built-in easing functions, or beziers, or keyframe based easings and support for custom ones
+- 🔄 **Multiple Executors**: Choose between Swing, simple, or parallel animation executors or custom ones
+- 🎭 **Kotlin DSL**: Fluent, type-safe API for Kotlin users
+- ⚡ **High Performance**: Optimized for smooth animations with minimal overhead
+- 🛠 **Extensible**: Easy to extend with custom easing functions and executors
 
 ## Animations 🎬
 
