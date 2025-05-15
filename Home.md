@@ -143,6 +143,8 @@ The library provides several predefined executors:
 Executors.SWING; // Specialized executor for Swing applications
 Executors.SIMPLE; // Basic executor for single-threaded animations
 Executors.PARALLEL; // Updates each animation in own thread
+Executors.RENDER; // Updates each animation. For working - use the update method which you should call in app lifecycle
+Executors.RENDER_PARALLEL; // Updates each animation in its own thread. For working - use the update method which you should call in app lifecycle
 ```
 
 ### Configuring Executors
